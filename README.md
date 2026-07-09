@@ -1,4 +1,6 @@
-# 🛒 Amazon Homepage Clone
+# 🛒 ShopVerse
+
+### Amazon Homepage Clone | HTML5 & CSS3
 
 A responsive **Amazon Homepage Clone** built using **HTML5** and **CSS3** as part of my front-end web development learning journey.
 
